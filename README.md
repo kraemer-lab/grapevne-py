@@ -1,3 +1,5 @@
+> **Deprecated.** This repository and the PyPI package are retained for historical installs only. GRAPEVNE v2 no longer uses `grapevne`/`grapevne-py`; it vendors `grapevne_helper.py` and exported workflows bootstrap a pinned Snakemake 9.27.2 environment. No further releases or issue triage are planned.
+
 # grapevne-py
 
 Designed for use with [GRAPEVNE](https://github.com/kraemer-lab/GRAPEVNE), the Graphical Analytical Pipeline Development Environment - an interactive environment for building and validating data processing workflows, built around the Snakemake workflow manager.
